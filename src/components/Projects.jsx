@@ -16,16 +16,6 @@ const projects = [
     image: `${import.meta.env.BASE_URL}assets/projects/banking.svg`,
   },
   {
-    title: "Ride Booking Platform",
-    meta: "In progress · 2026",
-    desc: "Platform for booking rides on demand: riders request a trip, get matched with a nearby driver and follow it end to end.",
-    tech: ["Java", "Spring Boot"],
-    // add the GitHub URL here once the repo is public
-    link: "",
-    // sample image: replace with a screenshot of the project UI
-    image: `${import.meta.env.BASE_URL}assets/projects/car.svg`,
-  },
-  {
     title: "Restaurant Reservations",
     meta: "Personal project",
     desc: "Web application to manage a restaurant's table reservations, with a Laravel back end and a React front end.",

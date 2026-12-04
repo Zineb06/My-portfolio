@@ -54,33 +54,34 @@ const JobList = () => {
       jobTitle: "Software Engineer Intern @",
       duration: "MAR 2026 - AUG 2026 · LILLE, FRANCE",
       desc: [
-        "Project: intelligent virtual try-on and clothing recommendation assistant (Python / React.js).",
-        "Implemented a conversational AI agent orchestrating tool calls: speech recognition, language generation, gesture recognition, recommendations and virtual clothing try-on.",
-        "Full ownership of the technical lifecycle: architecture, development, testing, deployment and iteration on user feedback.",
+        "Project Mira: an application with an intelligent assistant for virtual try-on and clothing recommendations.",
+        "Designed and shipped a 13-page FastAPI + React.js PWA orchestrating 6 AI models (Whisper, MediaPipe, Llama 3, Gemini Vision, Edge-TTS, fashn-vton).",
+        "Full ownership of the technical lifecycle: architecture, development, testing, AI integration and iteration on user feedback.",
+        "Cut the assistant's response time from 10s to 3s by streaming audio in segments and switching inference to Groq.",
       ],
     },
     Chronnocorp: {
       jobTitle: "Fullstack Web Developer Intern @",
       duration: "APR 2025 - AUG 2025 · FULL REMOTE",
       desc: [
-        "Built a fullstack application (Java / React.js) to compare housing based on reviews and ratings from former tenants.",
-        "Set up secure JWT authentication, unit and end-to-end tests, and a CI/CD pipeline.",
+        "Designed and built an application where former tenants rate and review the housing they lived in, backed by a secure REST API.",
+        "Set up secure authentication, role-based access management, unit tests and a CI/CD pipeline, ensuring separated access and reliable business operations.",
       ],
     },
     "TIAD Lab": {
       jobTitle: "Machine Learning Research Intern @",
       duration: "JAN 2024 - JUL 2024 · BENI MELLAL, MOROCCO",
       desc: [
-        "Implemented a bilevel optimization approach based on gradient descent aggregation (BDA) for skin cancer classification.",
+        "Improved a CNN's skin cancer classification performance from 49.8% to 90.1% using a bilevel optimization approach.",
         "Conducted under the supervision of Prof. Mourad Nachaoui.",
       ],
     },
     HiziConnect: {
-      jobTitle: "Web Developer Intern @",
+      jobTitle: "Fullstack Web Developer Intern @",
       duration: "MAY 2023 - SEP 2023 · FULL REMOTE",
       desc: [
-        "Developed the admin area of a school management application (Java / Angular).",
-        "Built RESTful APIs, secure authentication, role-based access control and automated tests.",
+        "Developed the admin area of a school management application (Java Spring Boot / Angular).",
+        "Built secure REST APIs with role-based access control (Spring Security).",
       ],
     },
   };

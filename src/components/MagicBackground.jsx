@@ -7,7 +7,6 @@ import "../styles/MagicBackground.css";
   - glowing blue / violet fireflies drifting around
   - an occasional shooting star
   - slowly drifting aurora blobs (CSS)
-  - the cursor glow on .glow-card
 */
 
 const COLORS = ["122, 184, 255", "177, 140, 255", "214, 226, 255"];
@@ -150,24 +149,13 @@ const MagicBackground = () => {
       raf = requestAnimationFrame(frame);
     };
 
-    // Cursor-following glow on glass cards
-    const onPointerMove = (e) => {
-      const card = e.target.closest && e.target.closest(".glow-card");
-      if (!card) return;
-      const r = card.getBoundingClientRect();
-      card.style.setProperty("--mx", `${e.clientX - r.left}px`);
-      card.style.setProperty("--my", `${e.clientY - r.top}px`);
-    };
-
     build();
     raf = requestAnimationFrame(frame);
     window.addEventListener("resize", build);
-    window.addEventListener("pointermove", onPointerMove, { passive: true });
 
     return () => {
       cancelAnimationFrame(raf);
       window.removeEventListener("resize", build);
-      window.removeEventListener("pointermove", onPointerMove);
     };
   }, []);
 
