@@ -55,18 +55,8 @@
 .intro-name {
   font-family: "NTR", sans-serif;
   color: var(--violet);
-  background: linear-gradient(90deg, var(--blue), var(--violet), #d9c8ff, var(--blue));
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
   font-weight: bold;
   font-size: 80px;
-  animation: name-flow 6s linear infinite;
-}
-
-@keyframes name-flow {
-  to { background-position: 300% 0; }
 }
 
 .intro-subtitle {
