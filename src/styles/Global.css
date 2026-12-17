@@ -19,7 +19,6 @@
   --blue-tint: rgba(122, 184, 255, 0.1);
   --violet: #b18cff;
   --violet-tint: rgba(177, 140, 255, 0.12);
-  --accent-gradient: linear-gradient(90deg, var(--blue), var(--violet));
 }
 
 ::selection {
@@ -27,17 +26,13 @@
   color: var(--white);
 }
 
-/* ---------- Magical touches ---------- */
-
 .section-header::after {
-  background: linear-gradient(90deg, rgba(122, 184, 255, 0.5), rgba(177, 140, 255, 0.15), transparent) !important;
+  background: var(--lightest-navy) !important;
 }
 
-/* Glass card */
+/* Card surface */
 .glow-card {
   position: relative;
-  background: var(--glass) !important;
+  background: var(--light-navy) !important;
   border: 1px solid var(--glass-border) !important;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
 }

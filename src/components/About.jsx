@@ -63,9 +63,6 @@ const About = () => {
                   <img alt="Zineb Houmaidi" src={`${import.meta.env.BASE_URL}assets/zineb.jpg`} />
                 </div>
               </div>
-              <span className="about-sparkle about-sparkle--1">✦</span>
-              <span className="about-sparkle about-sparkle--2">✧</span>
-              <span className="about-sparkle about-sparkle--3">✦</span>
             </div>
           </div>
         </div>

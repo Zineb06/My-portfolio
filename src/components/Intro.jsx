@@ -23,8 +23,7 @@ const Intro = () => {
           <div className="intro-desc">
             I'm  a Fullstack software engineer based in France. I build web
             applications end to end and love bringing AI into them, from LLM
-            agents and RAG pipelines to machine learning. I love art and creativity, and the
-            intersection between tech and art is my passion.
+            agents and RAG pipelines to machine learning.
           </div>
           <a href="mailto:houmaidi.zineb@gmail.com" className="intro-contact">
             <EmailRoundedIcon />

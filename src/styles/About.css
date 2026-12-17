@@ -54,12 +54,7 @@
   font-weight: bold;
 }
 
-/* ---------- Photo with a rotating magic ring ---------- */
-@property --ring-angle {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: false;
-}
+/* ---------- Photo ---------- */
 
 .about-image {
   padding-left: 70px;
@@ -72,20 +67,19 @@
 }
 
 .about-photo-frame {
-  --ring-angle: 0deg;
   position: relative;
   width: 280px;
   aspect-ratio: 4 / 5;
-  padding: 3px;
-  border-radius: 22px;
-  background: conic-gradient(from var(--ring-angle), var(--blue), var(--violet), rgba(122, 184, 255, 0.1), var(--violet), var(--blue));
+  padding: 6px;
+  border-radius: 20px;
+  border: 1px solid var(--lightest-navy);
 }
 
 .about-photo-clip {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  border-radius: 19px;
+  border-radius: 14px;
 }
 
 .about-photo-frame img {
@@ -97,40 +91,7 @@
   object-position: 50% 50%;
   transform: scale(1.5);
   transform-origin: 50% 48%;
-  border-radius: 19px;
   filter: saturate(0.95) contrast(1.03);
-}
-
-/* soft blue/violet tint over the photo to blend it with the night palette */
-.about-photo-frame::after {
-  content: "";
-  position: absolute;
-  inset: 3px;
-  border-radius: 19px;
-  pointer-events: none;
-  background: linear-gradient(160deg, rgba(122, 184, 255, 0.12), transparent 40%, rgba(177, 140, 255, 0.22));
-  mix-blend-mode: soft-light;
-}
-
-@keyframes ring-spin {
-  to { --ring-angle: 360deg; }
-}
-
-.about-sparkle {
-  position: absolute;
-  color: var(--violet);
-  text-shadow: 0 0 10px currentColor;
-  pointer-events: none;
-  animation: sparkle-float 4s ease-in-out infinite;
-}
-
-.about-sparkle--1 { top: -14px; right: -12px; font-size: 22px; }
-.about-sparkle--2 { bottom: 30px; left: -22px; font-size: 18px; color: var(--blue); animation-delay: 1.3s; }
-.about-sparkle--3 { top: 45%; right: -26px; font-size: 12px; animation-delay: 2.4s; }
-
-@keyframes sparkle-float {
-  0%, 100% { transform: translateY(0) scale(1); opacity: 0.9; }
-  50% { transform: translateY(-10px) scale(0.7); opacity: 0.4; }
 }
 
 @media only screen and (max-width: 860px) {
@@ -167,12 +128,5 @@
   .about-description a,
   .about-description b {
     font-size: 17px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .about-photo-frame,
-  .about-sparkle {
-    animation: none;
   }
 }

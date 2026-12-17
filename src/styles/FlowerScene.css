@@ -220,27 +220,6 @@
   transform: rotate(-70deg) rotateY(30deg) scale(0.6);
 }
 
-/* Floating lights */
-.flower-scene .flower__light {
-  position: absolute;
-  bottom: 0vmin;
-  width: 1vmin;
-  height: 1vmin;
-  background-color: #cdb4ff;
-  border-radius: 50%;
-  filter: blur(0.2vmin);
-  animation: light-ans 4s linear infinite backwards;
-}
-.flower-scene .flower__light:nth-child(odd) { background-color: #a7d8ff; }
-.flower-scene .flower__light--1 { left: -2vmin; animation-delay: 1s; }
-.flower-scene .flower__light--2 { left: 3vmin; animation-delay: 0.5s; }
-.flower-scene .flower__light--3 { left: -6vmin; animation-delay: 0.3s; }
-.flower-scene .flower__light--4 { left: 6vmin; animation-delay: 0.9s; }
-.flower-scene .flower__light--5 { left: -1vmin; animation-delay: 1.5s; }
-.flower-scene .flower__light--6 { left: -4vmin; animation-delay: 3s; }
-.flower-scene .flower__light--7 { left: 3vmin; animation-delay: 2s; }
-.flower-scene .flower__light--8 { left: -6vmin; animation-delay: 3.5s; }
-
 /* ---------- Grass ---------- */
 .flower-scene .flower__grass {
   --c: var(--leaf);
@@ -633,13 +612,6 @@
   0% { transform: scale(0); opacity: 0; }
 }
 
-@keyframes light-ans {
-  0% { opacity: 0; transform: translateY(0vmin); }
-  25% { opacity: 1; transform: translateY(-5vmin) translateX(-2vmin); }
-  50% { opacity: 1; transform: translateY(-15vmin) translateX(2vmin); filter: blur(0.2vmin); }
-  75% { transform: translateY(-20vmin) translateX(-2vmin); filter: blur(0.2vmin); }
-  100% { transform: translateY(-30vmin); opacity: 0; filter: blur(1vmin); }
-}
 @keyframes moving-flower-1 {
   0%, 100% { transform: rotate(2deg); }
   50% { transform: rotate(-2deg); }

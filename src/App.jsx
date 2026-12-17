@@ -9,8 +9,6 @@ import ArtGallery from "./components/ArtGallery";
 import Credits from "./components/Credits";
 import NavBar from "./components/NavBar";
 import SidebarNav from "./components/SidebarNav";
-import MagicBackground from "./components/MagicBackground";
-import CursorSparkles from "./components/CursorSparkles";
 import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 import "./styles/Global.css";
@@ -24,8 +22,6 @@ function App() {
 
   return (
     <div className="App">
-      <MagicBackground />
-      <CursorSparkles />
       <NavBar />
       <SidebarNav />
       <div id="content">

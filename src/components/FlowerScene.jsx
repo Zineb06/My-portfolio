@@ -10,9 +10,6 @@ const Flower = ({ n, stemLeaves }) => (
         <div key={i} className={`flower__leaf flower__leaf--${i}`} />
       ))}
       <div className="flower__white-circle" />
-      {range(8).map((i) => (
-        <div key={i} className={`flower__light flower__light--${i}`} />
-      ))}
     </div>
     <div className="flower__line">
       {range(stemLeaves).map((i) => (
